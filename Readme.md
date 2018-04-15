@@ -8,10 +8,12 @@ Antlr moet geïnstalleerd worden via de Eclipse Marketplace.
 Antlr genereerd verschillende java klassen waarmee je de grammatica kan controleren volgens het **Vertaler.g4** bestand.
 Dit bestand is te vinden in de package: **nl.hu.v2pafr.antlr**
 
+**Note:** De gegenereerde klassen zijn te vinden in target/generated-sources/antlr4
+
 ## Probleem met Antlr
 Dit programma kan grammatica toevoegen en vertalen in runtime, maar de parser van Antlr die herkent de nieuwe grammatica dan niet. Iedere wijziging die je doet in het **Vertaler.g4** bestand zorgt ervoor dat de klassen die Antlr genereerd opnieuw gegenereerd moeten worden.
 
-**Note:** Deze gegenereerde klassen zijn te vinden in target/generated-sources/antlr4
+
 
 
 
