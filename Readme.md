@@ -2,7 +2,8 @@ Voor dit project is bij het programmeren gebruik gemaakt van de **JRE System Lib
 
 Voor het controleren van de grammatica is er gebruik gemaakt van **Antlr**.
 
-Antlr moet geïnstalleerd worden via de Eclipse Marketplace.
+Een Antlr-addon moet geïnstalleerd worden voor je IDE.
+Voor Eclipse: via de Eclipse Marketplace, voor andere IDE's weet ik het niet.
 * Zoek op Antlr en selecteer het eerste resultaat
 
 Antlr genereerd verschillende java klassen waarmee je de grammatica kan controleren volgens het **Vertaler.g4** bestand.
