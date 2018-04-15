@@ -16,5 +16,7 @@ Mijn programma kan grammatica toevoegen en vertalen in runtime, maar de parser v
 
 Iedere wijziging die je doet in het Vertaler.g4 bestand zorgt ervoor dat de klassen die Antlr genereerd opnieuw opgebouwd moeten worden (soort van Update die je alleen kan doen door het programma opnieuw op te starten).
 
-
+## Antlr Jar bestand
+Het kan zijn dat de **antlr.jar** die via een **dependency** in de **pom.xml** opgehaald hoort te worden, niet goed werkt.
+Daarom heb de jar apart in een folder gezet, dan kan je die gebruiken.
 
