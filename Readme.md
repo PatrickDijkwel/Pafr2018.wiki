@@ -10,11 +10,6 @@ Dit bestand is te vinden in de package: **nl.hu.v2pafr.antlr**
 
 **Note:** De gegenereerde klassen zijn te vinden in target/generated-sources/antlr4
 
-## Probleem met Antlr
-Mijn programma kan grammatica toevoegen en vertalen in runtime, maar de parser van Antlr die herkent de nieuwe grammatica dan niet.
-
-Iedere wijziging die je doet in het **Vertaler.g4** bestand zorgt ervoor dat de klassen die Antlr genereerd opnieuw opgebouwd moeten worden (soort van Update die je alleen kan doen door het programma opnieuw op te starten).
-
 
 
 
